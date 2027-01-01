@@ -1,0 +1,1 @@
+window.CALC={o:{a:['usd',function({goal,deal,win}){return goal/(win/100)}],b:['num',function({goal,deal,win}){return Math.ceil(goal/deal)}],c:['num',function({goal,deal,win}){return Math.ceil(goal/deal/(win/100))}]},share:"{a} pipeline, {c} opportunities"};
